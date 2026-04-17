@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consumo de API con fetch y Axios</title>
+
+    <!-- CSS externo -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Axios -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Consumo de API de estudiantes</h1>
+
+        <section>
+            <h2>Consultar estudiantes</h2>
+            <div class="buttons">
+                <button class="fetch" onclick="getStudentsFetch()">GET con fetch</button>
+                <button class="axios" onclick="getStudentsAxios()">GET con Axios</button>
+            </div>
+        </section>
+
+        <section>
+            <h2>Registrar estudiante</h2>
+            <input type="text" id="name" placeholder="Nombre">
+            <input type="email" id="email" placeholder="Correo">
+            <input type="number" id="age" placeholder="Edad">
+
+            <div class="buttons">
+                <button class="fetch" onclick="createStudentFetch()">POST con fetch</button>
+                <button class="axios" onclick="createStudentAxios()">POST con Axios</button>
+            </div>
+        </section>
+
+        <section>
+            <h2>Resultado</h2>
+            <pre id="resultado"></pre>
+        </section>
+    </div>
+
+    <!-- Tu JS -->
+    <script src="app.js"></script>
+
+</body>
+</html>
